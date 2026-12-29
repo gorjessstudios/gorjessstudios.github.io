@@ -331,8 +331,6 @@
       <p>Interested in touring a space? Fill out the pre-lease application below to get started. After we review your answers, a team member will follow up within 48 hours to set up your tour.</p>
       <div class="pill-row">
         <span class="pill">Booth <strong>$125</strong>/wk on a 12-month lease</span>
-        <span class="pill">Suite <strong>$150</strong>/wk on a 12-month lease</span>
-        <span class="pill"><strong>$165</strong>/wk on a 6-month lease</span>
         <span class="pill">Billed weekly</span>
       </div>
 
@@ -355,15 +353,15 @@
         <div class="faq-title">Good to know</div>
         <details>
           <summary>How does leasing work?</summary>
-          <p>1. Complete this pre-lease application. 2. We review it and reach out within 48 hours to set up a tour. 3. Tour the studio and decide on a booth or suite. 4. Sign your rental agreement and pay your deposit. 5. Move in.</p>
+          <p>1. Complete this pre-lease application. 2. We review it and reach out within 48 hours to set up a tour. 3. Tour the studio and decide on a booth. 4. Sign your rental agreement and pay your deposit. 5. Move in.</p>
         </details>
         <details>
           <summary>What does the space cost?</summary>
-          <p>On a 12-month lease, a booth is $125 per week and a suite is $150 per week. The 6-month lease is $165 per week. Rent is billed weekly and auto-drafted every Saturday by 7:00 PM through Square.</p>
+          <p>A committed booth is $125 per week on a 12-month term. Suites are rented by the day for $50. Rent is billed weekly and auto-drafted every Saturday by 7:00 PM through Square.</p>
         </details>
         <details>
           <summary>What perks do I get?</summary>
-          <p>Every new approved renter gets the first week for $100. The 12-month lease also locks your rate for the full term and earns 4 free weeks: 1 free week at months 3, 6, 9, and 12. The 6-month lease does not include the free weeks.</p>
+          <p>Every new approved renter gets the first week for $100. It also locks your rate for the full term and earns 4 free weeks: 1 free week at months 3, 6, 9, and 12.</p>
         </details>
         <details>
           <summary>What is included in my rent?</summary>
@@ -403,21 +401,15 @@
             <div class="sc-name">Booth</div>
             <div class="sc-total">Furnished: chair, station and mirror included.</div>
           </label>
-          <label class="space-card" id="card-suite" onclick="selectSpace('suite')">
-            <input type="radio" name="space_type" value="Suite">
-            <div class="sc-label">Suite · 2 Open</div>
-            <div class="sc-name">Suite</div>
-            <div class="sc-total">Includes a rolling cart, chair and mirror.</div>
-          </label>
         </div>
 
         <div class="field" style="margin-top:22px;">
           <label>Choose your lease option</label>
           <div class="radio-row">
-            <label class="radio-chip" onclick="selectChip(this)"><input type="radio" name="lease_option" value="12-month lease - booth $125/week, suite $150/week" required>12-month lease · Booth $125/wk, Suite $150/wk</label>
-            <label class="radio-chip" onclick="selectChip(this)"><input type="radio" name="lease_option" value="6-month lease - $165/week">6-month lease · $165/wk</label>
+            <label class="radio-chip" onclick="selectChip(this)"><input type="radio" name="lease_option" value="12-month lease - booth $125/week" required>12-month lease · Booth $125/wk</label>
+           
           </div>
-          <span class="hint" style="margin-top:8px;">12-month: rate locked, plus 4 free weeks (1 each at months 3, 6, 9, and 12). 6-month: no free weeks. Both: first week $100.</span>
+          <span class="hint" style="margin-top:8px;">Rate locked, plus 4 free weeks (1 each at months 3, 6, 9, and 12). First week $100. Suites are daily only.</span>
         </div>
       </div>
 
@@ -552,18 +544,18 @@
 
         <div class="terms-box">
           <ul>
-            <li>12-month lease: booth $125/week, suite $150/week. 6-month lease: $165/week. Billed weekly, with rent due every Saturday by 7:00 PM via Square auto-draft.</li>
+            <li>12-month lease: booth $125/week. Billed weekly, with rent due every Saturday by 7:00 PM via Square auto-draft.</li>
             <li>$150 security deposit due at signing, refundable per the rental agreement.</li>
-            <li>Either party may end the agreement with 30 days' written notice.</li>
-            <li>Leaving without 30 days' written notice results in a $150 early termination fee and forfeiture of the security deposit.</li>
+            <li>Either party may end the agreement with 2 weeks written notice.</li>
+            <li>Leaving without 2 weeks written notice results in a $150 early termination fee and forfeiture of the security deposit.</li>
             <li>New renter move-in special: first week $100, then your regular weekly rate begins week 2.</li>
-            <li>12-month lease only: rate locked for the term, plus 4 free weeks (1 each at months 3, 6, 9, and 12).</li>
+            <li>Rate locked for the term, plus 4 free weeks (1 each at months 3, 6, 9, and 12).</li>
             <li>No proration for partial weeks.</li>
           </ul>
 
           <div class="agree-row">
-            <input type="checkbox" id="agree_term" name="agree_term" value="Agrees to lease term, 30-day notice, and early termination fee" required>
-            <label for="agree_term">I understand my lease is billed weekly, that either party may end it with 30 days' written notice, and that leaving without notice results in an early termination fee and forfeiture of my deposit.</label>
+            <input type="checkbox" id="agree_term" name="agree_term" value="Agrees to lease term, 2-week notice, and early termination fee" required>
+            <label for="agree_term">I understand my lease is billed weekly, that either party may end it with 2 weeks written notice, and that leaving without notice results in an early termination fee and forfeiture of my deposit.</label>
           </div>
           <div class="agree-row">
             <input type="checkbox" id="agree_payment" name="agree_payment" value="Agrees to Saturday Square auto-draft" required>
@@ -597,7 +589,6 @@
 <script>
 function selectSpace(type){
   document.getElementById('card-booth').classList.remove('selected');
-  document.getElementById('card-suite').classList.remove('selected');
   document.getElementById('card-' + type).classList.add('selected');
   document.getElementById('card-' + type).querySelector('input').checked = true;
 }

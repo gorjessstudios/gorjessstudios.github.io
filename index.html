@@ -94,7 +94,7 @@ nav {
 .section-eyebrow { font-size: 11px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 1rem; }
 .section-headline { font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 300; line-height: 1.15; color: var(--black); margin-bottom: 0.75rem; }
 .section-sub { font-size: 14px; font-weight: 300; color: var(--mid); line-height: 1.7; margin-bottom: 3rem; max-width: 520px; }
-.rental-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.rental-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
 .rental-card { background: var(--warm-white); border: 1px solid var(--border); padding: 2.5rem 1.75rem; position: relative; display: flex; flex-direction: column; }
 .rental-card.featured { border-color: var(--gold); }
 .rental-badge { position: absolute; top: -1px; right: 2rem; background: var(--gold); color: var(--warm-white); font-size: 10px; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; padding: 4px 12px; }
@@ -290,7 +290,7 @@ footer { background: #080808; padding: 2.5rem 2rem; display: flex; justify-conte
         <div class="hero-stat-label">Weekly Spaces From</div>
       </div>
       <div>
-        <div class="hero-stat-num">$25</div>
+        <div class="hero-stat-num">$35</div>
         <div class="hero-stat-label">Daily Rentals From</div>
       </div>
     </div>
@@ -352,11 +352,10 @@ footer { background: #080808; padding: 2.5rem 2rem; display: flex; justify-conte
     <div class="section-eyebrow">The Weekly Option</div>
     <h2 class="section-headline">Make GorJess Studios <em>your business home.</em></h2>
     <p class="section-sub">A dedicated space to serve your clients, grow your clientele and build your own brand — without carrying the overhead of an entire salon.</p>
-    <p class="weekly-availability">Currently filling: 1 booth &middot; 2 suites</p>
+    <p class="weekly-availability">Committed booths are weekly. Suites rent by the day.</p>
 
     <div class="weekly-card">
       <div class="weekly-price">$125 <span>/ week booth</span></div>
-      <div class="weekly-price">$150 <span>/ week suite</span></div>
       <div class="weekly-deposit">$150 security deposit</div>
 
       <ul class="weekly-features">
@@ -384,10 +383,10 @@ footer { background: #080808; padding: 2.5rem 2rem; display: flex; justify-conte
         <p>Set up on the open floor where clients — and other people in the studio — can see you work. If you're still growing your clientele, the visibility works in your favor.</p>
       </div>
       <div class="space-compare-card">
-        <div class="sc-badge">2 Suites Open</div>
-        <h3>Private Suite</h3>
-        <p class="sc-furnish">Includes a rolling cart, chair and mirror.</p>
-        <p>An enclosed, private space of your own. If you already have an established clientele, a suite gives you and your clients privacy without needing the open floor to bring people in.</p>
+        <div class="sc-badge">Rent by the day</div>
+        <h3>Suite</h3>
+        <p class="sc-furnish">A room with its own door, $50 a day.</p>
+        <p>Pick only the days you need. Suites are open at the top and not soundproof, so come tour first if sound matters for your service.</p>
       </div>
     </div>
   </div>
@@ -400,19 +399,6 @@ footer { background: #080808; padding: 2.5rem 2rem; display: flex; justify-conte
     <h2 class="section-headline">Not ready for weekly? <em>Work here for the day.</em></h2>
     <p class="section-sub">Need a professional space for a client day, content day, guest appointment or a temporary work setup? Book only the day you need.</p>
     <div class="rental-cards">
-
-      <div class="rental-card">
-        <div class="rental-type">Flexible</div>
-        <div class="rental-name">Daily MUA Booth</div>
-        <div class="rental-price">$25 <span>/ day</span></div>
-        <p class="rental-desc">7:00 AM to 9:00 PM. Payment is required to secure a daily reservation.</p>
-        <ul class="rental-features">
-          <li>7:00 AM - 9:00 PM access</li>
-          <li>MUA station for the day</li>
-          <li>WiFi included</li>
-        </ul>
-        <a class="rental-cta dark" href="daily.html#book">Book a Day</a>
-      </div>
 
       <div class="rental-card">
         <div class="rental-type">Flexible</div>
@@ -497,7 +483,7 @@ footer { background: #080808; padding: 2.5rem 2rem; display: flex; justify-conte
         <p class="step-body">Bring your clients, your tools and your brand.</p>
       </div>
     </div>
-    <div class="daily-path"><strong>Booking a day instead?</strong> Choose your date &rarr; Select MUA booth, booth or suite &rarr; Complete booking &rarr; Pay &rarr; Show up and work.</div>
+    <div class="daily-path"><strong>Booking a day instead?</strong> Choose your date &rarr; Select a booth or suite &rarr; Complete booking &rarr; Pay &rarr; Show up and work.</div>
   </div>
 </section>
 
@@ -519,11 +505,7 @@ footer { background: #080808; padding: 2.5rem 2rem; display: flex; justify-conte
 
     <div class="faq-item">
       <button class="faq-q" onclick="toggle(this)">How much is weekly rent? <span class="faq-chevron">&#8964;</span></button>
-      <div class="faq-a">Booths are $125/week and suites are $150/week.</div>
-    </div>
-    <div class="faq-item">
-      <button class="faq-q" onclick="toggle(this)">Is the booth and suite the same weekly price? <span class="faq-chevron">&#8964;</span></button>
-      <div class="faq-a">No. Booths are $125/week and suites are $150/week.</div>
+      <div class="faq-a">A committed booth is $125/week. Suites are rented by the day for $50.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q" onclick="toggle(this)">How much is the deposit? <span class="faq-chevron">&#8964;</span></button>
@@ -535,11 +517,11 @@ footer { background: #080808; padding: 2.5rem 2rem; display: flex; justify-conte
     </div>
     <div class="faq-item">
       <button class="faq-q" onclick="toggle(this)">How long is the rental term? <span class="faq-chevron">&#8964;</span></button>
-      <div class="faq-a">Your agreement is a 12-month term billed weekly. Either party may end the agreement with 30 days' written notice.</div>
+      <div class="faq-a">Your agreement is a 12-month term billed weekly. Either party may end the agreement with 2 weeks notice.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q" onclick="toggle(this)">Do you offer daily rentals? <span class="faq-chevron">&#8964;</span></button>
-      <div class="faq-a">Yes. MUA booth rentals are $25/day, booth rentals are $35/day and suites are $50/day.</div>
+      <div class="faq-a">Yes. Booth rentals are $35/day and suites are $50/day.</div>
     </div>
     <div class="faq-item">
       <button class="faq-q" onclick="toggle(this)">What are daily rental hours? <span class="faq-chevron">&#8964;</span></button>
@@ -579,7 +561,7 @@ footer { background: #080808; padding: 2.5rem 2rem; display: flex; justify-conte
         <ol>
           <li>Fill out the application on this site.</li>
           <li>We review and follow up within 48 hours.</li>
-          <li>Tour the space and choose your booth or suite.</li>
+          <li>Tour the space and choose your booth.</li>
           <li>Sign your agreement and provide your deposit.</li>
           <li>Show up and get to work.</li>
         </ol>
